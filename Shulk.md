@@ -1,4 +1,4 @@
-# Shulk
+
 Related to Shulkers, the bodies of the Shulk are outfitted with a protective shell-like skin.
 
 ### Hoarder
