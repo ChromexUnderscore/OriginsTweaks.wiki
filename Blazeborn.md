@@ -1,4 +1,4 @@
-# Blazeborn
+
 Late descendants of the Blaze, the Blazeborn are naturally immune to the perils of the Nether.
 
 ### Fire Immunity
