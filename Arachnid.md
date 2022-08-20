@@ -1,4 +1,4 @@
-# Arachnid
+
 Their climbing abilities and the ability to trap their foes in spiderweb make the Arachnid perfect hunters.
 
 ### Climbing
