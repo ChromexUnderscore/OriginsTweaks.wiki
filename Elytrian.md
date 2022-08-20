@@ -1,4 +1,4 @@
-# Elytrian
+
 Often flying around in the winds, Elytrians are uncomfortable when they don't have enough space above their head.
 
 ### Winged
