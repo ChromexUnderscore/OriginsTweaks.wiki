@@ -1,4 +1,4 @@
-# Phantom
+
 As half-human and half-phantom offspring, these creatures can switch between a Phantom and a normal form.
 
 ### Phasing
