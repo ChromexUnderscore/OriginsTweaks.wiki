@@ -1,4 +1,4 @@
-> The Arachnid is more fragile than your average player, 
+The Arachnid is more fragile than your average player, but
 
 ***
 
