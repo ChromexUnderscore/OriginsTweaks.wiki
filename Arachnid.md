@@ -1,11 +1,12 @@
-
-Their climbing abilities and the ability to trap their foes in spiderweb make the Arachnid perfect hunters.
+W.I.P
 
 ### Climbing
-You are able to climb up any kind of wall, not just ladders.
+Arachnids can climb up any wall like a regular player would using ladders.
+They can hold the shift key in mid-climb to prevent sliding down the wall until released; this however does not prevent climbing higher. 
 
 ### Master of Webs
-You can shoot your Web onto any solid Surface, which gives you a small forward Boost. When you hit an enemy, they get stuck in cobweb for a while.
+This power contains multiple abilities related to webs.
+- 
 
 ### Carnivore
 Your diet is restricted to meat, you can't eat vegetables.
