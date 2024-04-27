@@ -1,4 +1,6 @@
-The Arachnid is more fragile than your average player, but
+The Arachnid is a nimble Origin, able to freely climb walls and even grapple using webs.
+
+They excell at hunting and trapping their prey.
 
 ***
 
