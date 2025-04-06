@@ -1,20 +1,10 @@
+#### Teleportation [OM]
 
-Born as sons and daughters of the Ender Dragon, Enderians are capable of teleporting but are vulnerable to water.
++ Teleporting via pearl grants an invincibility window against suffocation.
 
-### Teleportation
-Whenever you want, you may throw an ender pearl which deals no damage, allowing you to teleport.
+#### Slender Body [OM]
 
-### Recall
-By concentrating your teleportation Power, you are able to determine a specific location as your Emergency Exit.
-
-### Reflex
-You dodge any Arrow automatically without taking damage on a 10 Second Cooldown.
-
-### Ender Body
-Your Body resembles that of your fellow Endermen, making you taller and able to reach further.
-
-### Scared of Gourds
-You are afraid of pumpkins. For a good reason.
-
-### Hydrophobia
-You receive damage over time while in contact with water.
++ You are 2.5 Blocks tall and can reach 50% further.
++ Enderians will dodge projectiles.
+	+ Cooldown: 5 seconds. 
+	+ Teleports onto a random block within 8 blocks radius that is not air, bedrock or a fluid source block.
