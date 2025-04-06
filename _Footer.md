@@ -1,3 +1,3 @@
-The OriginsTweaks Wiki is currently under construction!
+**[OM]** Tags mark changes to Powers from the [Origins Mod](https://modrinth.com/mod/origins).
 
-![A Minecraft Scaffolding Block](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/0f/Floating_Scaffolding_BE2.png/revision/latest/scale-to-width/60)
+**[OT]** Tags mark New Powers added by OriginsTweaks.
