@@ -1,27 +1,20 @@
+# Avian
 
-The Avian race has lost their ability to fly a long time ago. Now these peaceful creatures can be seen gliding from one place to another.
+#### Featherweight [OM]
 
-### Featherweight
-You fall as gently to the ground as a feather would.
++ Uses the [Secondary] Key as toggle instead of Sneaking.
 
-### Fresh Air
-When sleeping, your bed needs to be at an altitude of at least 86 blocks.
+#### Animal Friendship [OT]
 
-### Like Air
-Modifiers to your walking speed also apply while you're airborne.
++ Tameable Animals can be tamed and certain animals will trust and fight for the Avian. 
+	+ Activated with the [Primary] Key.
+	+ Cooldown: 2 Minutes.
+	+ Tameable: Wolves, Cats, Parrots, Horses, Donkeys, Mules, Llamas.
+	+ Trusting: Axolotls, Foxes, Ocelots.
 
-### Tailwind
-You are a little bit quicker on foot than others.
+#### Green Thumb [OT]
 
-### Oviparous
-Whenever you wake up in the morning, you will lay an egg.
-
-### Vegetarian
-You can't digest any meat.
-
-### Heaven's Grace
-Your Heavenly Ancestors graced you with the art of Bow Combat.
-Spectral Arrows deal more Damage.
-
-### Dual Wielding
-When holding a second Sword of the same material in your Offhand, you are able to hit a second time using your Primary Ability Key.
++ Harvesting crops with a Hoe increases the amount of items dropped and have a chance to drop gold variants.
+	+ Bonus drop ratio is equivalent to Fortune II and stacks.
+	+ Gold Crops have a 50% chance of dropping one per block harvested.
+	+ Glistering Melons are edible and provide 6 Hunger points and 4 Saturation points.
