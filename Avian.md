@@ -1,5 +1,3 @@
-# Avian
-
 #### Featherweight [OM]
 
 + Uses the [Secondary] Key as toggle instead of Sneaking.
