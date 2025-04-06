@@ -1,20 +1,20 @@
+#### Moisture
++ Merlings now have a body moisture resource which prevents drying out for a while.
+	+ Body Moisture has 600 Units, which last for 10 minutes in The Overworld and The End, and 5 Minutes in The Nether.
+	+ You can regain Moisture by stepping in water, standing in a water cauldron or drinking a bottle of water.
+		+ Bottles of Water will refill 60 Units of Moisture.
++ Conduit Power lasts longer and delays drying out.
+	+ Conduit Power will be extended to 5 Minutes when near an activated conduit and underwater.
+	+ Conduit Power will prevent the Moisture bar from expiring while it's active.
 
-These natural inhabitants of the ocean are not used to being out of the water for too long.
+#### Aquadynamic [OT]
++ Merlings can [craft tridents](https://cdn.modrinth.com/data/FRBxogjw/images/2d0819e26f5afce6716b9584f21c022b9175bc86.png).
++ Melee and Ranged attacks with Tridents deal more damage if the Merling is underwater.
 
-### Gills
-You can breathe underwater, but not on land.
+#### Fins [OM]
++ Merlings can dash underwater while swimming.
+	+ Cooldown: 5 seconds.
+	+ This effect stacks with depth strider enchantments.
 
-### Wet Eyes
-Your vision underwater is perfect.
-
-### Aqua Affinity
-You may break blocks underwater as others do on land.
-
-### Fins
-Your underwater speed is increased.
-
-### Like Water
-When underwater, you do not sink to the ground unless you want to.
-
-### Hydro Knowledge
-Due to your experience with physics Underwater, you are able to throw Tridents more efficiently.
+#### Aquatic [OM]
++ Merling's Natural Spawn point is located in ocean biomes.
