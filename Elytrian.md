@@ -1,23 +1,28 @@
+#### Gift of the Skies [OM]
 
-Often flying around in the winds, Elytrians are uncomfortable when they don't have enough space above their head.
++ Elytrians can launch from the ground or ascend while gliding.
+	+ Activate using [Primary] Key:
+		+ While grounded to launch ~20 Blocks into the air.
+		+ While gliding to ascend up to 7 Blocks upwards.
+	+ Elytrians have limited stamina used for launching and ascending.
+		+ Rest on the ground or sleep to refill stamina.
+	+ Heavy Armor (13+ Armor) weakens effects of the ability and costs more stamina.
+	+ 20 Armor or higher prevents launch and ascend.
 
-### Winged
-You have Elytra wings without needing to equip any.
+#### Aerial Combatant [OM]
 
-### Gift of the Wind
-Every 30 seconds, you are able to launch about 20 blocks up into the air.
++ Now only activates after gliding for at least 3 Seconds.
++ Melee Attacks gain a 2x damage increase.
++ Ranged Attacks gain a 1.5x damage increase.
 
-### Aerial Combatant
-You deal substantially more damage while in Elytra flight.
+#### Companion Mounting [OT]
 
-### Need for Mobility
-You can not fly while wearing any heavy armor (armor with protection values higher than chainmail).
++ Players can right click an elytrian to mount them.
+	+ Pressing the [Secondary] Key kicks off the passenger. 
+	+ Passengers also get kicked off if the elytrian crashes into terrain or is hit by a projectile.
++ Ability contributed by AnimGoated.
 
-### Claustrophobia
-Being somewhere with a low ceiling for too long will weaken you and make you slower.
+#### Elytra Options [OT]
 
-### Brittle Bones
-You take more damage from falling and flying into blocks.
-
-### Boost
-Pressing your Secondary Power key while gliding will provide you with a small forward boost.
++ Elytrians can pick between vanilla elytra rendering, a custom wing texture exclusive to their Elytra or no wing rendering.
+	+ A template for custom wings is appended in modrinth and github releases.
