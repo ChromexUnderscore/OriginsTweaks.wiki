@@ -1,5 +1,3 @@
-# Arachnid
-
 The Arachnid origin grants players spider-like abilities, allowing them to climb walls, use webs for mobility, and inflict venomous attacks. This origin is ideal for players who enjoy extensive mobility and tactical combat.
 
 ## Abilities
