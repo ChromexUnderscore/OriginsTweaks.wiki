@@ -1,18 +1,19 @@
-#### Featherweight [OM]
+The **Avian** origin provides players with (flightless) bird-like traits, granting abilities which help with farming and general movement. Below is a detailed breakdown of the abilities available to Avians:
 
-+ Uses the [Secondary] Key as toggle instead of Sneaking.
+## Abilities
 
-#### Animal Friendship [OT]
+### Featherweight [OM]
+- Allows toggling the **Featherweight** ability using the **[Secondary] Key** instead of sneaking.
 
-+ Tameable Animals can be tamed and certain animals will trust and fight for the Avian. 
-	+ Activated with the [Primary] Key.
-	+ Cooldown: 2 Minutes.
-	+ Tameable: Wolves, Cats, Parrots, Horses, Donkeys, Mules, Llamas.
-	+ Trusting: Axolotls, Foxes, Ocelots.
+### Animal Friendship [OT]
+- Grants the ability to tame and gain the trust of certain animals:
+    - **Tameable Animals**: Wolves, Cats, Parrots, Horses, Donkeys, Mules, Llamas.
+    - **Trusting Animals**: Axolotls, Foxes, Ocelots.
+- Activated using the **[Primary] Key**.
+- Cooldown: **2 minutes**.
 
-#### Green Thumb [OT]
-
-+ Harvesting crops with a Hoe increases the amount of items dropped and have a chance to drop gold variants.
-	+ Bonus drop ratio is equivalent to Fortune II and stacks.
-	+ Gold Crops have a 50% chance of dropping one per block harvested.
-	+ Glistering Melons are edible and provide 6 Hunger points and 4 Saturation points.
+### Green Thumb [OT]
+- Enhances crop harvesting when using a Hoe:
+    - Increases item drops with an effect equivalent to **Fortune II**, which stacks with other bonuses.
+    - **Gold Crops**: 50% chance to drop one per block harvested.
+    - **Glistering Melons**: Edible and restore **6 Hunger points** and **4 Saturation points**.
