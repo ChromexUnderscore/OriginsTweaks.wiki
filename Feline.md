@@ -1,36 +1,37 @@
-The Merling origin grants players aquatic abilities, making them masters of underwater exploration and combat. This origin is ideal for players who enjoy oceanic adventures.
+The Feline origin grants players cat-like traits, enhancing agility, movement, and rewarding unarmed combat. This origin is ideal for players who enjoy mobility and fast paced melee combat.
 
 ## Abilities
 
-### Moisture [OM]
-- Merlings have a **Body Moisture Bar** that prevents drying out:
-    - **600 Units** of Moisture last for **10 minutes** in the Overworld and the End, and **5 minutes** in the Nether.
-    - Regain Moisture by:
-        - Stepping in water.
-        - Standing in a water cauldron.
-        - Drinking a bottle of water (**+60 Units** per bottle).
-    - **Conduit Power** extends Moisture duration and delays drying out:
-        - Lasts **5 minutes** when near an activated conduit and underwater.
-        - Prevents the Body Moisture Bar from expiring while active.
+### Natural Hunter [OT]
+- Felines deal increased melee damage when unarmed, but must regularly resharpen their claws:
+    - Resharpen claws by interacting with specific blocks in order:
+        - **Wood Tier**: Wood, Logs, Wool, or Carpet.
+        - **Stone Tier**: Smooth Stone, Polished Granite, Polished Andesite, or Polished Diorite.
+        - **Iron Tier**: Iron Blocks.
+        - **Diamond Tier**: Diamond Blocks.
+    - Claw Tiers deal damage comparable to their sword counterparts, attack faster, and inflict less knockback, making them effective for combos.
+- Food made from fish restores an additional **3 Hunger Points** and **2 Saturation Points**.
 
-### Aquadynamic [OT]
-- Merlings can **craft Tridents**.
-    - [Crafting Recipe](https://cdn.modrinth.com/data/FRBxogjw/images/2d0819e26f5afce6716b9584f21c022b9175bc86.png).
-- **Trident Attacks** (melee and ranged) deal increased damage when underwater.
+### Acrobatics [OM]
+- Hold the **[Sneak] Key** to charge your jump, then press the **[Jump] Key** to leap.
+    - Jump height ranges from **2 to 6 blocks**, depending on charge level, with added forward momentum.
+    - Charge can be held for a few seconds after releasing **[Sneak]**.
+    - **Cooldown**: 3 seconds.
 
-### Fins [OM]
-- Merlings can **dash underwater** while swimming:
-    - **Cooldown**: 5 seconds.
-    - Stacks with **Depth Strider** enchantments.
+### Weak Arms [OM]
+- Breaking stone blocks is **50% slower**, and some tough stone blocks cannot be broken without the **Strength Effect** or a pickaxe with **Efficiency**.
+- **Affected Stone Blocks**:
+    - Stone, Stone Ores, Ancient Debris, Granite, Diorite, Andesite, Sandstone, Smooth Sandstone, Red Sandstone, Smooth Red Sandstone, Smooth Basalt, Calcite, Block of Amethyst, Budding Amethyst, Tuff, Dripstone Block, Netherrack, Basalt, Magma Block, End Stone.
+- **Tough Stone Blocks**:
+    - Deepslate, Reinforced Deepslate, Deepslate Ores, Obsidian, Crying Obsidian, Blackstone, Gilded Blackstone.
 
-### Aquatic [OM]
-- Merlings' **natural spawn point** is in ocean biomes.
+### Nocturnal [OM]
+- Activate or deactivate Night Vision using the **[Secondary] Key**.
 
 ## Playstyle Tips
-- Keep an eye on your **Body Moisture Bar** and plan your exploration around water sources.
-- Use **Conduit Power** to extend your time in dry environments and maintain Moisture levels.
-- Craft a Trident for underwater combat without the need to farm Drowned.
-- Use the **Fins Ability** to quickly move through bodies of water.
-- Combine **Depth Strider** enchantments with your **Fins Ability** for unparalleled swim speeds.
-- Carry bottles of water as a backup to quickly refill your Moisture Bar when away from water sources.
-- Use your aquatic abilities to explore ocean monuments, shipwrecks, and other underwater structures effectively.
+- Use **Natural Hunter** to deal damage with rapid unarmed strikes and maintain your claws by sharpening them on the appropriate blocks.
+    - Time your strikes to align with the invincibility frames of your targets.
+- Prioritize fish-based food for a more nourishing diet.
+- Take advantage of the **Chargeable High Jump** to navigate terrain or escape combat situations.
+- Be mindful of your **Weak Arms** when mining and focus on gathering resources that don't require breaking tough stone blocks.
+    - Use a Pickaxe enchanted with Efficiency or use Strength Potions to cancel the effects of **Weak Arms**.
