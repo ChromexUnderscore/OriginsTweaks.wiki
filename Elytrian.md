@@ -1,28 +1,41 @@
-#### Gift of the Skies [OM]
+The Elytrian origin grants players flight-related abilities, making them masters of aerial combat and mobility. This origin is perfect for players who enjoy soaring through the skies and engaging in strategic combat from above.
 
-+ Elytrians can launch from the ground or ascend while gliding.
-	+ Activate using [Primary] Key:
-		+ While grounded to launch ~20 Blocks into the air.
-		+ While gliding to ascend up to 7 Blocks upwards.
-	+ Elytrians have limited stamina used for launching and ascending.
-		+ Rest on the ground or sleep to refill stamina.
-	+ Heavy Armor (13+ Armor) weakens effects of the ability and costs more stamina.
-	+ 20 Armor or higher prevents launch and ascend.
+## Abilities
 
-#### Aerial Combatant [OM]
+### Gift of the Skies [OM]
+- Activate with the **[Primary] Key**:
+    - While grounded: Launch ~20 blocks into the air using **100 Stamina**.
+    - While gliding: Ascend up to 7 blocks using **25 Stamina**.
+- Max Stamina: **600**.
+    - Rest on the ground, sleep or respawn to refill stamina.
+- Wearing **13+ Armor** weakens the ability and increases stamina costs:
+    - +50 Stamina for launching.
+    - +25 Stamina for ascending.
+    - **20+ Armor** prevents launching and ascending entirely.
 
-+ Now only activates after gliding for at least 3 Seconds.
-+ Melee Attacks gain a 2x damage increase.
-+ Ranged Attacks gain a 1.5x damage increase.
+### Aerial Combatant [OM]
+- Activates after gliding for at least **3 seconds**.
+    - **Melee Attacks**: Gain a **2x damage increase**.
+    - **Ranged Attacks**: Gain a **1.5x damage increase**.
 
-#### Companion Mounting [OT]
+### Companion Mounting [OT]
+- Other players can **right-click** an Elytrian to mount them.
+    - Elytrians can **kick off passengers** by pressing the **[Secondary] Key**.
+    - Passengers are also dismounted if:
+        - The Elytrian crashes into terrain.
+        - The Elytrian is hit by a projectile.
+- This ability was contributed by **AnimGoated**.
 
-+ Players can right click an elytrian to mount them.
-	+ Pressing the [Secondary] Key kicks off the passenger. 
-	+ Passengers also get kicked off if the elytrian crashes into terrain or is hit by a projectile.
-+ Ability contributed by AnimGoated.
+### Elytra Options [OT]
+- Elytrians can choose between:
+    - **Vanilla Elytra Rendering**.
+    - **Custom Wing Textures** exclusive to their Elytra.
+    - **No Wing Rendering**.
+- A template for custom wings is available in **Modrinth** and **GitHub releases**.
 
-#### Elytra Options [OT]
-
-+ Elytrians can pick between vanilla elytra rendering, a custom wing texture exclusive to their Elytra or no wing rendering.
-	+ A template for custom wings is appended in modrinth and github releases.
+## Playstyle Tips
+- Use **Gift of the Skies** to quickly take to the skies or maintain your altitude.
+- Take advantage of **Aerial Combatant** to deal massive damage whilst gliding.
+- Be mindful of your **Stamina Bar** and avoid wearing heavy armor to maximize flight time.
+    - Optimal Armor Build: Iron Helmet paired with Chainmail Chestplate, Leggings and Boots.
+- Use **Companion Mounting** to quickly transport allies from A to B.
