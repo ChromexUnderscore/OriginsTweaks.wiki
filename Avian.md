@@ -1,19 +1,26 @@
-The **Avian** origin provides players with (flightless) bird-like traits, granting abilities which help with farming and general movement. Below is a detailed breakdown of the abilities available to Avians:
+The Avian origin provides players with (flightless) bird-like traits, emphasizing easy movement, farming crops and taming animals. This origin is perfect for players who enjoy farming, taming animals, and a lightweight playstyle.
 
 ## Abilities
 
 ### Featherweight [OM]
-- Allows toggling the **Featherweight** ability using the **[Secondary] Key** instead of sneaking.
+- Use the **[Secondary] Key** to toggle the Featherweight Ability instead of sneaking.
 
 ### Animal Friendship [OT]
-- Grants the ability to tame and gain the trust of certain animals:
+- Activate with the **[Primary] Key** to tame certain animals.
+    - **Cooldown**: 2 minutes.
     - **Tameable Animals**: Wolves, Cats, Parrots, Horses, Donkeys, Mules, Llamas.
+- Some Animals in Vanilla Minecraft can't be tamed, but have a "trust" mechanic.
+    - Trusting animals won't run from the Avian and will sometimes fight alongside them.
     - **Trusting Animals**: Axolotls, Foxes, Ocelots.
-- Activated using the **[Primary] Key**.
-- Cooldown: **2 minutes**.
 
 ### Green Thumb [OT]
-- Enhances crop harvesting when using a Hoe:
-    - Increases item drops with an effect equivalent to **Fortune II**, which stacks with other bonuses.
-    - **Gold Crops**: 50% chance to drop one per block harvested.
-    - **Glistering Melons**: Edible and restore **6 Hunger points** and **4 Saturation points**.
+- Harvesting crops with a hoe gives bonus item drops, which stacks with Fortune Enchantments.
+    - Crops have a 50% chance to drop golden variants.
+- **Glistering Melons**: Edible and restore **6 Hunger Points** and **4 Saturation Points**.
+    - They can be consumed twice as fast as regular food items.
+
+## Playstyle Tips
+- Activate the **Featherweight** ability for slow falling while exploring, and deactivate it to enable falling Critical Hits in combat.
+- Use **Animal Friendship** to tame animals without the need of the right item.
+- Craft a hoe to maximize farming efficiency and gain easy access to golden crop variants using the **Green Thumb** Ability.
+- Use **Glistering Melons** as a reliable food source during exploration or combat.
