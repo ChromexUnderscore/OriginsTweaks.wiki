@@ -1,28 +1,31 @@
-The **Arachnid** origin grants players spider-like abilities, allowing them to climb walls, grapple using webs, and inflict venomous attacks. Below is a detailed breakdown of the abilities available to Arachnids:
+The Arachnid origin grants players spider-like abilities, allowing them to climb walls, use webs for mobility, and inflict venomous attacks. This origin is ideal for players who enjoy mobility and tactical combat.
 
 ## Abilities
 
 ### Master of Webs [OM]
-- Adds a **webshot ability**:
-    - Activated using the **[Primary] Key**.
-    - Comes with **7 charges**, which regenerate over **30 seconds**.
-    - Allows grappling towards blocks and mobs within a **16-block range**.
-- **Cobweb crafting**:
-    - Cobwebs can now be crafted using **9 string** instead of the usual 2.
-    - Mining cobwebs while sneaking is faster and always drops **9 string**.
-- Arachnids can no longer catch mobs in webs on hit.
+- Adds a **Webshot Ability**: 
+    - Fire webs with the **[Primary] Key** to grapple to blocks or mobs within 16 blocks.
+    - **7 Charges**, regenerating over 35 seconds.
+    - Charges also refill after sleeping or respawning.
+- **Cobweb Crafting**: Cobwebs can be crafted using 9 strings instead of 2.
+- Sneaking while mining cobwebs is faster and guarantees 9 string drops.
 
 ### Venom [OT]
-- Grants a chance to inflict a **poison effect** during melee attacks:
-    - **25% chance** to apply **Poison II** for **5 seconds**.
-    - Cooldown: **5 seconds**.
-- Players can toggle between **Climbing** and **Venom** abilities using the **[Secondary] Key**.
+- Melee attacks have a **25% chance** to inflict **Poison II** for 5 seconds.
+- **Cooldown**: 5 seconds.
+- Switch between **Climbing** and **Venom** abilities using the **[Secondary] Key**.
 
 ### Climbing [OM]
-- Wall climbing no longer slows mining speed.
-- Players can toggle between **Climbing** and **Venom** abilities using the **[Secondary] Key**.
+- Climbing walls does not reduce mining speed.
+- Switch between **Climbing** and **Venom** abilities using the **[Secondary] Key**.
 
 ### Arthropod [OM]
-- Arachnids have a smaller stature:
-    - Height is reduced to **1.5 blocks**, allowing them to fit into **1-block gaps** when sneaking.
-- Fall damage is only taken after falling from a height greater than **16 blocks**.
+- Arachnids are **1.5 blocks tall** and can fit into 1-block gaps when sneaking.
+- Fall damage is only taken after falling more than **16 blocks**.
+
+## Playstyle Tips
+- Use the **Webshot Ability** to quickly traverse terrain or cycle in and out of combat.
+- Take advantage of your size to navigate tight spaces and avoid enemies.
+- Switch between **Climbing** and **Venom** abilities depending on the situation.
+    - Switching off **Climbing** can be helpful to not get stuck in narrow spaces such as doorways.
+- Craft cobwebs for traps, mob farms or to decorate builds that should feel abandoned.
