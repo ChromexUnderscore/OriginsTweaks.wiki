@@ -1,5 +1,3 @@
-# Avian
-
 The Avian origin provides players with (flightless) bird-like traits, emphasizing easy movement, farming crops and taming animals. This origin is perfect for players who enjoy farming, taming animals, and a lightweight playstyle.
 
 ## Abilities
