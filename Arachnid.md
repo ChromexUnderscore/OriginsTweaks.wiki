@@ -24,7 +24,7 @@ The Arachnid origin grants players spider-like abilities, allowing them to climb
 - Fall damage is only taken after falling more than **16 blocks**.
 
 ## Playstyle Tips
-- Use the **Webshot Ability** to quickly traverse terrain or cycle in and out of combat.
+- Use the **Webshot** Ability to quickly traverse terrain or cycle in and out of combat.
 - Take advantage of your size to navigate tight spaces and avoid enemies.
 - Switch between **Climbing** and **Venom** abilities depending on the situation.
     - Switching off **Climbing** can be helpful to not get stuck in narrow spaces such as doorways.
