@@ -1,3 +1,5 @@
+# Avian
+
 The Avian origin provides players with (flightless) bird-like traits, emphasizing easy movement, farming crops and taming animals. This origin is perfect for players who enjoy farming, taming animals, and a lightweight playstyle.
 
 ## Abilities
@@ -9,7 +11,7 @@ The Avian origin provides players with (flightless) bird-like traits, emphasizin
 - Activate with the **[Primary] Key** to tame certain animals.
     - **Cooldown**: 2 minutes.
     - **Tameable Animals**: Wolves, Cats, Parrots, Horses, Donkeys, Mules, Llamas.
-- Some Animals in Vanilla Minecraft can't be tamed, but have a "trust" mechanic.
+- Some Animals can't be tamed, but have a "trust" mechanic.
     - Trusting animals won't run from the Avian and will sometimes fight alongside them.
     - **Trusting Animals**: Axolotls, Foxes, Ocelots.
 
