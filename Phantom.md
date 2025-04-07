@@ -1,39 +1,43 @@
-#### Soulbound [OT]
+The Phantom origin grants players ghostly abilities, allowing them to phase through blocks, highlight enemies, and utilize spectral powers. This origin is ideal for players who enjoy stealth, evasion, and tactical gameplay.
 
-+ Adds a Soul Energy Gauge needed to use certain abilities.
-	+ Has 100 Units and regenerates within 50 Seconds.
-	+ Additional Soul Energy will be regenerated when near Soulfire.
-	+ Can also be recharged by killing mobs, with the amount of Soul Energy gained varying with the max health of the mob.
-		+ 0.5 - 5 Hearts: 5 Soul Energy.
-		+ 5.5 - 10 Hearts: 25 Soul Energy.
-		+ 10.5 - 50 Health: 50 Soul Energy.
-		+ 50+ Health (Usually Boss Mobs): Full Soul Energy.
+## Abilities
 
-#### Phantom Form [OM]
+### Soulbound [OT]
+- Introduces a **Soul Energy Gauge** required for certain abilities:
+    - **100 Units** of Soul Energy regenerate over **50 seconds**.
+    - Gain additional Soul Energy when near **Soulfire**.
+    - Recharge Soul Energy by killing mobs:
+        - **0.5 - 5 Hearts**: +5 Soul Energy.
+        - **5.5 - 10 Hearts**: +25 Soul Energy.
+        - **10.5 - 50 Health**: +50 Soul Energy.
+        - **50+ Health (Boss Mobs)**: Fully restores Soul Energy.
 
-+ Removed Hunger requirements in exchange for Soul Energy.
-	+ Phantom Form drains 0.5 Soul Energy per second.
+### Phantom Form [OM]
+- Enter a **Phantom Form** to become invisible and enable phasing:
+    - No longer requires Hunger but consumes **0.5 Soul Energy per second**.
 
-#### Phase [OM]
+### Phase [OM]
+- Smoothly phase through blocks without stopping at each layer:
+    - **Partial Phasing** restricts sprinting, swimming, and flying.
+    - **Full Phasing** additionally prevents attacking and interacting with blocks.
+- Consumes **1.5 Soul Energy per second**.
 
-+ Phasing up and down is now smoother, without halting at every block.
-+ Phasing restricts several actions.
-	+ Partial Phasing prevents sprinting, swimming and flying.
-	+ Fully Phasing prevents attacking and interacting with blocks.
-+ Drains 1.5 Soul Energy per second.
+### Spectral Wail [OT]
+- Highlight mobs and players with a **Glowing Effect**:
+    - Activate with the **[Secondary] Key**.
+    - Affects living mobs and players within a **32-block radius** for **10 seconds**.
+    - **Cooldown**: 30 seconds.
 
-#### Spectral Wail [OT]
+### Aurophobia [OM]
+- Phantoms are repelled by gold:
+    - Cannot eat **Golden Apples**, **Enchanted Golden Apples**, or **Golden Carrots**.
+    - Cannot wear **Golden Armor**.
+    - **Golden Tools** prevent mining and block interactions.
+    - Cannot phase through **pure golden blocks**.
 
-+ Can highlight living mobs using a Glowing Effect.
-	+ Activate with the [Secondary] Key.
-	+ Highlight Living Mobs in a 32 Block Radius.
-	+ Last for 10 Seconds.
-	+ Cooldown: 30 Seconds.
-
-#### Aurophobia
-
-+ Golden items and blocks have a repelling effect on phantoms.
-	+ Can't eat Golden Apples, Enchanted Golden Apples or Golden Carrots.
-	+ Can't wear golden Armor.
-	+ Golden tools prevent mining and certain interactions with blocks.
-	+ Can't phase through pure golden blocks.
+## Playstyle Tips
+- Monitor your **Soul Energy Gauge** to maintain Phantom Form and Phase abilities.
+- Use **Spectral Wail** to locate hidden players or mobs in dark areas or behind Blocks.
+- Avoid gold-based items and blocks to prevent restrictions on your abilities.
+- Use **Phantom Form** to evade combat or skip difficult terrain.
+- Be cautious when phasing, as you cannot attack or interact with the environment.
