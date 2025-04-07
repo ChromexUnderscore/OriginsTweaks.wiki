@@ -1,20 +1,36 @@
-#### Moisture
-+ Merlings now have a body moisture resource which prevents drying out for a while.
-	+ Body Moisture has 600 Units, which last for 10 minutes in The Overworld and The End, and 5 Minutes in The Nether.
-	+ You can regain Moisture by stepping in water, standing in a water cauldron or drinking a bottle of water.
-		+ Bottles of Water will refill 60 Units of Moisture.
-+ Conduit Power lasts longer and delays drying out.
-	+ Conduit Power will be extended to 5 Minutes when near an activated conduit and underwater.
-	+ Conduit Power will prevent the Moisture bar from expiring while it's active.
+The Merling origin grants players aquatic abilities, making them masters of underwater exploration and combat. This origin is ideal for players who enjoy oceanic adventures.
 
-#### Aquadynamic [OT]
-+ Merlings can [craft tridents](https://cdn.modrinth.com/data/FRBxogjw/images/2d0819e26f5afce6716b9584f21c022b9175bc86.png).
-+ Melee and Ranged attacks with Tridents deal more damage if the Merling is underwater.
+## Abilities
 
-#### Fins [OM]
-+ Merlings can dash underwater while swimming.
-	+ Cooldown: 5 seconds.
-	+ This effect stacks with depth strider enchantments.
+### Moisture [OM]
+- Merlings have a **Body Moisture Bar** that prevents drying out:
+    - **600 Units** of Moisture last for **10 minutes** in the Overworld and the End, and **5 minutes** in the Nether.
+    - Regain Moisture by:
+        - Stepping in water.
+        - Standing in a water cauldron.
+        - Drinking a bottle of water (**+60 Units** per bottle).
+    - **Conduit Power** extends Moisture duration and delays drying out:
+        - Lasts **5 minutes** when near an activated conduit and underwater.
+        - Prevents the Body Moisture Bar from expiring while active.
 
-#### Aquatic [OM]
-+ Merling's Natural Spawn point is located in ocean biomes.
+### Aquadynamic [OT]
+- Merlings can **craft Tridents**.
+    - [Crafting Recipe](https://cdn.modrinth.com/data/FRBxogjw/images/2d0819e26f5afce6716b9584f21c022b9175bc86.png).
+- **Trident Attacks** (melee and ranged) deal increased damage when underwater.
+
+### Fins [OM]
+- Merlings can **dash underwater** while swimming:
+    - **Cooldown**: 5 seconds.
+    - Stacks with **Depth Strider** enchantments.
+
+### Aquatic [OM]
+- Merlings' **natural spawn point** is in ocean biomes.
+
+## Playstyle Tips
+- Keep an eye on your **Body Moisture Bar** and plan your exploration around water sources.
+- Use **Conduit Power** to extend your time in dry environments and maintain Moisture levels.
+- Craft a Trident for underwater combat without the need to farm Drowned.
+- Use the **Fins Ability** to quickly move through bodies of water.
+- Combine **Depth Strider** enchantments with your **Fins Ability** for unparalleled swim speeds.
+- Carry bottles of water as a backup to quickly refill your Moisture Bar when away from water sources.
+- Use your aquatic abilities to explore ocean monuments, shipwrecks, and other underwater structures effectively.
