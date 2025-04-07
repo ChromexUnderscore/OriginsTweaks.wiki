@@ -1,72 +1,37 @@
-#### Natural Hunter [OT]
+The Feline origin grants players cat-like traits, enhancing agility, movement, and rewarding unarmed combat. This origin is ideal for players who enjoy mobility and fast paced melee combat.
 
-+ Felines deal increased melee damage when not using any tools, but have to regularly resharpen their claws.
-	+ Resharpen by using certain blocks in order:
-		+ Wood, Logs, Wool or Carpet for Wood Tier.
-		+ Smooth Stone, Polished Granite, -Andesite  or -Diorite for Stone Tier.
-		+ Iron Block for Iron Tier.
-		+ Diamond Block for Diamond Tier.
-	+ Claw Tiers will deal damage relative to their sword counterparts, but attack faster and inflict less knockback making them effective in combos.
-+ Food made from Fish is more nourishing.
-	+ Hunger increased by 3 points.
-	+ Saturation increased by 2 points.
+## Abilities
 
-#### Acrobatics [OM]
+### Natural Hunter [OT]
+- Felines deal increased melee damage when unarmed, but must regularly resharpen their claws:
+    - Resharpen claws by interacting with specific blocks in order:
+        - **Wood Tier**: Wood, Logs, Wool, or Carpet.
+        - **Stone Tier**: Smooth Stone, Polished Granite, Polished Andesite, or Polished Diorite.
+        - **Iron Tier**: Iron Blocks.
+        - **Diamond Tier**: Diamond Blocks.
+    - Claw Tiers deal damage comparable to their sword counterparts, attack faster, and inflict less knockback, making them effective for combos.
+- Food made from fish restores an additional **3 Hunger Points** and **2 Saturation Points**.
 
-+ Felines have a chargeable high jump.
-	+ Hold [Sneak] to charge the jump, press [Jump] to high jump.
-		+ Can jump 2 to 6 blocks, depending on charge level, and add some forwards momentum.
-		+ Cooldown: 3 seconds.
-		+ Charge can be held for a few seconds after releasing [Sneak].
+### Acrobatics [OM]
+- Hold the **[Sneak] Key** to charge your jump, then press the **[Jump] Key** to leap.
+    - Jump height ranges from **2 to 6 blocks**, depending on charge level, with added forward momentum.
+    - Charge can be held for a few seconds after releasing **[Sneak]**.
+    - **Cooldown**: 3 seconds.
 
-#### Weak Arms [OM]
+### Weak Arms [OM]
+- Breaking stone blocks is **50% slower**, and some tough stone blocks cannot be broken without the **Strength Effect** or a pickaxe with **Efficiency**.
+- **Affected Stone Blocks**:
+    - Stone, Stone Ores, Ancient Debris, Granite, Diorite, Andesite, Sandstone, Smooth Sandstone, Red Sandstone, Smooth Red Sandstone, Smooth Basalt, Calcite, Block of Amethyst, Budding Amethyst, Tuff, Dripstone Block, Netherrack, Basalt, Magma Block, End Stone.
+- **Tough Stone Blocks**:
+    - Deepslate, Reinforced Deepslate, Deepslate Ores, Obsidian, Crying Obsidian, Blackstone, Gilded Blackstone.
 
-+ Breaking stone blocks is half as fast and some tough stone blocks can't be broken when not under the effect of strength or using a pickaxe with efficiency.
-	+ stone blocks include:
-		+ Stone
-		+ Coal Ore
-		+ Copper Ore
-		+ Iron Ore
-		+ Gold Ore
-		+ Redstone Ore
-		+ Emerald Ore
-		+ Lapis Ore
-		+ Diamond Ore
-		+ Ancient Debris
-		+ Granite
-		+ Diorite
-		+ Andesite
-		+ Sandstone
-		+ Smooth Sandstone
-		+ Red Sandstone
-		+ Smooth Red Sandstone
-		+ Smooth Basalt
-		+ Calcite
-		+ Block of Amethyst
-		+ Budding Amethyst
-		+ Tuff
-		+ Dripstone Block
-		+ Netherrack
-		+ Basalt
-		+ Magma Block
-		+ End Stone
+### Nocturnal [OM]
+- Activate or deactivate Night Vision using the **[Secondary] Key**.
 
-	+ Tough stone blocks include:
-		+ Deepslate
-		+ Reinforced Deepslate
-		+ Deepslate Coal Ore
-		+ Deepslate Iron Ore
-		+ Deepslate Copper Ore
-		+ Deepslate Gold Ore
-		+ Deepslate Redstone Ore
-		+ Deepslate Emerald Ore
-		+ Deepslate Lapis Ore
-		+ Deepslate Diamond Ore
-		+ Obsidian
-		+ Crying Obsidian
-		+ Blackstone
-		+ Gilded Blackstone
-
-#### Nocturnal [OM]
-
-+ Night Vision can be toggled with [Secondary].
+## Playstyle Tips
+- Use **Natural Hunter** to deal damage with rapid unarmed strikes and maintain your claws by sharpening them on the appropriate blocks.
+    - Time your strikes to align with the invincibility frames of your targets.
+- Prioritize fish-based food for a more nourishing diet.
+- Take advantage of the **Chargeable High Jump** to navigate terrain or escape combat situations.
+- Be mindful of your **Weak Arms** when mining and focus on gathering resources that don't require breaking tough stone blocks.
+    - Use a Pickaxe enchanted with Efficiency or use Strength Potions to cancel the effects of **Weak Arms**.
