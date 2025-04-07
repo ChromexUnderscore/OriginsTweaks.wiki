@@ -10,13 +10,12 @@ The **Arachnid** origin grants players spider-like abilities, allowing them to c
 - **Cobweb crafting**:
     - Cobwebs can now be crafted using **9 string** instead of the usual 2.
     - Mining cobwebs while sneaking is faster and always drops **9 string**.
-- Note: Arachnids can no longer catch mobs in webs on hit.
+- Arachnids can no longer catch mobs in webs on hit.
 
 ### Venom [OT]
 - Grants a chance to inflict a **poison effect** during melee attacks:
     - **25% chance** to apply **Poison II** for **5 seconds**.
     - Cooldown: **5 seconds**.
-- Replaces the previous close combat webbing ability.
 - Players can toggle between **Climbing** and **Venom** abilities using the **[Secondary] Key**.
 
 ### Climbing [OM]
