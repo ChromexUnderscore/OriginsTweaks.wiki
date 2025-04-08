@@ -12,20 +12,29 @@ The Feline origin grants players cat-like traits, enhancing agility, movement, a
     - Claw Tiers deal damage comparable to their sword counterparts, attack faster, and inflict less knockback, making them effective for combos.
 - Food made from fish restores an additional **3 Hunger Points** and **2 Saturation Points**.
 
-### Acrobatics [OM]
+### Acrobatics [C]
 - Hold the **[Sneak] Key** to charge your jump, then press the **[Jump] Key** to leap.
     - Jump height ranges from **2 to 6 blocks**, depending on charge level, with added forward momentum.
     - Charge can be held for a few seconds after releasing **[Sneak]**.
     - **Cooldown**: 3 seconds.
 
-### Weak Arms [OM]
+### Weak Arms [C]
 - Breaking stone blocks is **50% slower**, and some tough stone blocks cannot be broken without the **Strength Effect** or a pickaxe with **Efficiency**.
 - **Affected Stone Blocks**:
     - Stone, Stone Ores, Ancient Debris, Granite, Diorite, Andesite, Sandstone, Smooth Sandstone, Red Sandstone, Smooth Red Sandstone, Smooth Basalt, Calcite, Block of Amethyst, Budding Amethyst, Tuff, Dripstone Block, Netherrack, Basalt, Magma Block, End Stone.
 - **Tough Stone Blocks**:
     - Deepslate, Reinforced Deepslate, Deepslate Ores, Obsidian, Crying Obsidian, Blackstone, Gilded Blackstone.
 
-### Nocturnal [OM]
+### Velvet Paws [U]
++ Your footsteps don't cause any vibrations which could otherwise be picked up by nearby lifeforms.
+
+### Nine Lives [U]
++ You have 1 less heart of health than humans.
+
+### Catlike Appearance [U]
++ Creepers are scared of you and will only explode if you attack them first.
+
+### Nocturnal [C]
 - Activate or deactivate Night Vision using the **[Secondary] Key**.
 
 ## Playstyle Tips
