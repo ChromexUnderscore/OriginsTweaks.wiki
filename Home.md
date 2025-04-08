@@ -11,15 +11,6 @@ In this wiki, you'll find:
 
 OriginsTweaks is available on both **[Modrinth](https://modrinth.com/mod/originstweaks)** and **[GitHub](https://github.com/ChromexUnderscore/OriginsTweaks)**. Be sure to check out these platforms for the latest updates, additional resources, and community contributions.
 
-OriginsTweaks currently offers translations for following Languages:
-+ English (US)
-+ English (United Kingdom)
-+ German
-+ Joke Languages:
-    + Shakespearean English
-    + Pirate Speak
-    + LOLCAT
-
 <a href="https://modrinth.com/mod/originstweaks"><img src="https://img.shields.io/badge/Available_on-Modrinth-%2300AF5C?logo=modrinth&logoColor=%2300AF5C"></a>
 <a href="https://github.com/ChromexUnderscore/OriginsTweaks"><img src="https://img.shields.io/badge/Available_on-GitHub-%23181717?logo=github&logoColor=%23181717"></a>
 
