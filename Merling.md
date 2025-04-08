@@ -2,7 +2,10 @@ The Merling origin grants players aquatic abilities, making them masters of unde
 
 ## Abilities
 
-### Moisture [OM]
+### Gills [U]
++ You can breathe underwater, but not on land.
+
+### Moisture [C]
 - Merlings have a **Body Moisture Bar** that prevents drying out:
     - **600 Units** of Moisture last for **10 minutes** in the Overworld and the End, and **5 minutes** in the Nether.
     - Regain Moisture by:
@@ -18,13 +21,23 @@ The Merling origin grants players aquatic abilities, making them masters of unde
     - [Crafting Recipe](https://cdn.modrinth.com/data/FRBxogjw/images/2d0819e26f5afce6716b9584f21c022b9175bc86.png).
 - **Trident Attacks** (melee and ranged) deal increased damage when underwater.
 
-### Fins [OM]
+### Fins [C]
 - Merlings can **dash underwater** while swimming:
     - **Cooldown**: 5 seconds.
     - Stacks with **Depth Strider** enchantments.
 
-### Aquatic [OM]
+### Wet Eyes [U]
++ Your vision underwater is perfect.
+    + Toggle with the **[Primary] Key**.
+
+### Aqua Affinity [U]
++ You may break blocks underwater as others do on land.
+
+### Like Water [U]
+
+### Aquatic [C]
 - Merlings' **natural spawn point** is in ocean biomes.
++ They are part of Aquatic group, and take more damage from the Impaling Enchantment. 
 
 ## Playstyle Tips
 - Keep an eye on your **Body Moisture Bar** and plan your exploration around water sources.
