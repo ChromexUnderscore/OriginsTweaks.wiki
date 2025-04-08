@@ -1,8 +1,11 @@
-The Shulk origin grants players abilities inspired by Shulkers, emphasizing defense, levitation, and tactical combat. This origin is ideal for players who enjoy tanky playstyles and creative mobility options.
+The Shulk origin grants players abilities inspired by Shulkers, adding abilities related to defense, levitation effects and a bigger Inventory. This origin is ideal for players who enjoy tanky playstyles and a safe inventory.
 
 ## Abilities
 
-### Sturdy Skin [OM]
+### Hoarder [U]
++ You have access to an additional 9 slots of inventory, which keep the items on death.
+
+### Sturdy Skin [C]
 - Shulks have a base **Natural Armor** of **3 points**.
 - **Sneaking** grants up to **7 bonus defense**, for a total of **10 Natural Armor Points**.
     - Taking a **heavy hit** (damage > 3 Hearts) causes:
@@ -10,14 +13,21 @@ The Shulk origin grants players abilities inspired by Shulkers, emphasizing defe
         - Shell Buildup cooldown for **30 seconds**.
 
 ### Antigravity Pellet [OT]
-- Shulks can utilize **Shulker Bullets** or inflict **Levitation** on themselves:
-    - **Shulker Bullet**:
-        - Activate with the **[Secondary] Key** to shoot a Shulker Bullet.
+- Shulks can inflict **Levitation** on themselves:
+    - Activate with the **[Secondary] Key** to shoot a Shulker Bullet.
         - Bullets have **perfect accuracy** and **no gravity**.
         - **Cooldown**: 40 seconds.
-    - **Self-Inflicted Levitation**:
-        - Activate by holding **[Sneak]** and pressing the **[Secondary] Key**.
+    - Activate by holding **[Sneak]** and pressing the **[Secondary] Key**.
         - Levitation lasts for **10 seconds**.
+
+### Strong Arms [U]
++ You are strong enough to break natural stones without using a pickaxe.
+
+### Unwieldy [U]
++ The way your hands are formed provide no way of holding a shield upright.
+
+### Large Appetite [U]
++ You exhaust much quicker than others, thus requiring you to eat more.
 
 ## Playstyle Tips
 - Use **Sturdy Skin** to absorb damage and maintain a strong defense in combat.
