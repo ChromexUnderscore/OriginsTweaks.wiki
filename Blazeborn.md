@@ -2,7 +2,7 @@ The Blazeborn origin grants players fire-based abilities, making them formidable
 
 ## Abilities
 
-### Burning Wrath [OM]
+### Burning Wrath [C]
 - Activate with the **[Primary] Key** to enable fire abilities:
     - Set yourself on fire for **30 seconds**.
     - Light **Campfires**, fuel **Furnaces**, and **Brewing Stands** while on fire.
@@ -14,9 +14,19 @@ The Blazeborn origin grants players fire-based abilities, making them formidable
     - Fireballs have **no gravity**.
     - **Cooldown**: 10 seconds.
 
-### Fire Immunity [OM]
+### Fire Immunity [C]
 - Move slightly faster through **lava** and swim when submerged.
 - Gain improved **Lava Vision**, comparable to the **Fire Resistance Effect**.
+
+### Nether Inhabitant [U]
++ Your natural spawn will be in the Nether.
+
+### Hotblooded [U]
++ Due to your hot body, venoms burn up, making you immune to poison and hunger status effects.
+
+### Hydrophobia [U]
+
++ You receive damage over time while in contact with water.
 
 ## Playstyle Tips
 - Use **Burning Wrath** to improve damage output during combat or use utility blocks without fuel.
