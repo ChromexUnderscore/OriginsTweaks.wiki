@@ -2,8 +2,8 @@ The Arachnid origin grants players spider-like abilities, allowing them to climb
 
 ## Abilities
 
-### Master of Webs [OM]
-- Adds a **Webshot Ability**: 
+### Master of Webs [C]
+- Adds a **Webshot Ability**:
     - Fire webs with the **[Primary] Key** to grapple to blocks or mobs within 16 blocks.
     - **7 Charges**, regenerating over 35 seconds.
     - Charges also refill after sleeping or respawning.
@@ -15,13 +15,20 @@ The Arachnid origin grants players spider-like abilities, allowing them to climb
 - **Cooldown**: 5 seconds.
 - Switch between **Climbing** and **Venom** abilities using the **[Secondary] Key**.
 
-### Climbing [OM]
+### Climbing [C]
 - Climbing walls does not reduce mining speed.
 - Switch between **Climbing** and **Venom** abilities using the **[Secondary] Key**.
 
-### Arthropod [OM]
+### Arthropod [C]
 - Arachnids are **1.5 blocks tall** and can fit into 1-block gaps when sneaking.
 - Fall damage is only taken after falling more than **16 blocks**.
+
+### Fragile [U]
++ You have 3 less hearts of health than humans.
+
+### Carnivore [C]
++ Your diet is restricted to meat, you can't eat vegetables.
+    + Using Overgrown's Origins: Dietary Delights for support of modded foods.
 
 ## Playstyle Tips
 - Use the **Webshot** Ability to quickly traverse terrain or cycle in and out of combat.
