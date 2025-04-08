@@ -1,4 +1,4 @@
-The Phantom origin grants players ghostly abilities, allowing them to phase through blocks, highlight enemies, and utilize spectral powers. This origin is ideal for players who enjoy stealth, evasion, and tactical gameplay.
+The Phantom origin grants players ghostly abilities, allowing them to phase through blocks, highlight enemies, and utilize spectral powers. This origin is ideal for players who enjoy stealth and unrestricted movement.
 
 ## Abilities
 
@@ -12,11 +12,11 @@ The Phantom origin grants players ghostly abilities, allowing them to phase thro
         - **10.5 - 50 Health**: +50 Soul Energy.
         - **50+ Health (Boss Mobs)**: Fully restores Soul Energy.
 
-### Phantom Form [OM]
+### Phantom Form [C]
 - Enter a **Phantom Form** to become invisible and enable phasing:
     - No longer requires Hunger but consumes **0.5 Soul Energy per second**.
 
-### Phase [OM]
+### Phase [C]
 - Smoothly phase through blocks without stopping at each layer:
     - **Partial Phasing** restricts sprinting, swimming, and flying.
     - **Full Phasing** additionally prevents attacking and interacting with blocks.
@@ -28,12 +28,18 @@ The Phantom origin grants players ghostly abilities, allowing them to phase thro
     - Affects living mobs and players within a **32-block radius** for **10 seconds**.
     - **Cooldown**: 30 seconds.
 
-### Aurophobia [OM]
+### Aurophobia [C]
 - Phantoms are repelled by gold:
     - Cannot eat **Golden Apples**, **Enchanted Golden Apples**, or **Golden Carrots**.
     - Cannot wear **Golden Armor**.
     - **Golden Tools** prevent mining and block interactions.
     - Cannot phase through **pure golden blocks**.
+
+### Photoallergic [U]
++ You begin to burn in daylight if you are not invisible.
+
+### Translucent [U]
++ Your skin is translucent.
 
 ## Playstyle Tips
 - Monitor your **Soul Energy Gauge** to maintain Phantom Form and Phase abilities.
