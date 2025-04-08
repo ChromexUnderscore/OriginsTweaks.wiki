@@ -2,14 +2,20 @@ The Enderian origin grants players abilities inspired by Endermen, emphasizing t
 
 ## Abilities
 
-### Teleportation [OM]
+### Teleportation [C]
 - Teleporting via Ender Pearls grants a brief **invincibility window** against suffocation damage.
 
-### Slender Body [OM]
+### Slender Body [C]
 - Enderians are **2.5 blocks tall** and gain a **50% increase in reach**.
 - Automatically **dodge projectiles** by teleporting to a random block within an **8-block radius**:
     - **Cooldown**: 5 seconds.
     - Teleportation avoids air, bedrock, and fluid source blocks.
+
+### Hydrophobia [U]
++ You receive damage over time while in contact with water.
+
+### Scared of Gourds [U]
++ You are afraid of pumpkins. For good reason.
 
 ## Playstyle Tips
 - Use **Teleportation** to navigate challenging terrain or escape dangerous situations.
