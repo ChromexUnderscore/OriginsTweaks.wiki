@@ -2,7 +2,7 @@ The Elytrian origin grants players flight-related abilities, making them masters
 
 ## Abilities
 
-### Gift of the Skies [OM]
+### Gift of the Skies [C]
 - Activate with the **[Primary] Key**:
     - While grounded: Launch ~20 blocks into the air using **100 Stamina**.
     - While gliding: Ascend up to 7 blocks using **25 Stamina**.
@@ -13,11 +13,6 @@ The Elytrian origin grants players flight-related abilities, making them masters
     - +25 Stamina for ascending.
     - **20+ Armor** prevents launching and ascending entirely.
 
-### Aerial Combatant [OM]
-- Activates after gliding for at least **3 seconds**.
-    - **Melee Attacks**: Gain a **2x damage increase**.
-    - **Ranged Attacks**: Gain a **1.5x damage increase**.
-
 ### Companion Mounting [OT]
 - Other players can **right-click** an Elytrian to mount them.
     - Elytrians can **kick off passengers** by pressing the **[Secondary] Key**.
@@ -25,6 +20,17 @@ The Elytrian origin grants players flight-related abilities, making them masters
         - The Elytrian crashes into terrain.
         - The Elytrian is hit by a projectile.
 - This ability was contributed by **AnimGoated**.
+
+### Aerial Combatant [C]
+- Activates after gliding for at least **3 seconds**.
+    - **Melee Attacks**: Gain a **2x damage increase**.
+    - **Ranged Attacks**: Gain a **1.5x damage increase**.
+
+### Claustrophobia [U]
++ Being somewhere with a low ceiling for too long will weaken you and make you slower.
+
+### Brittle Bones [U]
++ You take more damage from falling and flying into blocks.
 
 ### Elytra Options [OT]
 - Elytrians can choose between:
