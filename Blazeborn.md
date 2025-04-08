@@ -1,47 +1,35 @@
-The Elytrian origin grants players flight-related abilities, making them masters of aerial combat and mobility. This origin is perfect for players who enjoy soaring through the skies and engaging in strategic combat from above.
+The Blazeborn origin grants players fire-based abilities, making them formidable in combat and resistant to heat. This origin is ideal for players who enjoy aggressive playstyles and thrive in dangerous environments such as the nether.
 
 ## Abilities
 
-### Gift of the Skies [C]
-- Activate with the **[Primary] Key**:
-    - While grounded: Launch ~20 blocks into the air using **100 Stamina**.
-    - While gliding: Ascend up to 7 blocks using **25 Stamina**.
-- Max Stamina: **600**.
-    - Rest on the ground, sleep or respawn to refill stamina.
-- Wearing **13+ Armor** weakens the ability and increases stamina costs:
-    - +50 Stamina for launching.
-    - +25 Stamina for ascending.
-    - **20+ Armor** prevents launching and ascending entirely.
+### Burning Wrath [C]
+- Activate with the **[Primary] Key** to enable fire abilities:
+    - Set yourself on fire for **30 seconds**.
+    - Light **Campfires**, fuel **Furnaces**, and **Brewing Stands** while on fire.
+    - Gain a **+25% Damage Bonus** and set enemies on fire for **8 seconds** with melee hits.
+    - **Cooldown**: 60 seconds.
 
-### Companion Mounting [OT]
-- Other players can **right-click** an Elytrian to mount them.
-    - Elytrians can **kick off passengers** by pressing the **[Secondary] Key**.
-    - Passengers are also dismounted if:
-        - The Elytrian crashes into terrain.
-        - The Elytrian is hit by a projectile.
-- This ability was contributed by **AnimGoated**.
+### Firecharged Projectile [OT]
+- Fire a burst of **3 Fireballs** with the **[Secondary] Key**:
+    - Fireballs have **no gravity**.
+    - **Cooldown**: 10 seconds.
 
-### Aerial Combatant [C]
-- Activates after gliding for at least **3 seconds**.
-    - **Melee Attacks**: Gain a **2x damage increase**.
-    - **Ranged Attacks**: Gain a **1.5x damage increase**.
+### Fire Immunity [C]
+- Move slightly faster through **lava** and swim when submerged.
+- Gain improved **Lava Vision**, comparable to the **Fire Resistance Effect**.
 
-### Claustrophobia [U]
-+ Being somewhere with a low ceiling for too long will weaken you and make you slower.
+### Nether Inhabitant [U]
++ Your natural spawn will be in the Nether.
 
-### Brittle Bones [U]
-+ You take more damage from falling and flying into blocks.
+### Hotblooded [U]
++ Due to your hot body, venoms burn up, making you immune to poison and hunger status effects.
 
-### Elytra Options [OT]
-- Elytrians can choose between:
-    - **Vanilla Elytra Rendering**.
-    - **Custom Wing Textures** exclusive to their Elytra.
-    - **No Wing Rendering**.
-- A template for custom wings is available in **Modrinth** and **GitHub releases**.
+### Hydrophobia [U]
+
++ You receive damage over time while in contact with water.
 
 ## Playstyle Tips
-- Use **Gift of the Skies** to quickly take to the skies or maintain your altitude.
-- Take advantage of **Aerial Combatant** to deal massive damage whilst gliding.
-- Be mindful of your **Stamina Bar** and avoid wearing heavy armor to maximize flight time.
-    - Optimal Armor Build: Iron Helmet paired with Chainmail Chestplate, Leggings and Boots.
-- Use **Companion Mounting** to quickly transport allies from A to B.
+- Use **Burning Wrath** to improve damage output during combat or use utility blocks without fuel.
+- Take advantage of **Fire Immunity** to navigate lava-filled areas with ease.
+- Use **Firecharged Projectile** to attack enemies from a distance, especially in open spaces.
+- Be mindful of the cooldowns to time your abilities effectively during combat.
