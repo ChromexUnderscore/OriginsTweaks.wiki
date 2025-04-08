@@ -2,7 +2,7 @@ The Avian origin provides players with (flightless) bird-like traits, emphasizin
 
 ## Abilities
 
-### Featherweight [OM]
+### Featherweight [C]
 - Use the **[Secondary] Key** to toggle the Featherweight Ability instead of sneaking.
 
 ### Animal Friendship [OT]
@@ -18,6 +18,22 @@ The Avian origin provides players with (flightless) bird-like traits, emphasizin
     - Crops have a 50% chance to drop golden variants.
 - **Glistering Melons**: Edible and restore **6 Hunger Points** and **4 Saturation Points**.
     - They can be consumed twice as fast as regular food items.
+
+### Tailwind [U]
++ You are a little bit quicker on foot than others.
+
+### Like Air [U]
++ Modifiers to your walking speed also apply while you're airborne.
+
+### Vegetarian [C]
++ You can't digest any meat.
+    + Using Overgrown's Origins: Dietary Delights for support of modded foods.
+
+### Fresh Air [U]
++ When sleeping, your bed needs to be at an altitude of at least 86 blocks, so you can breathe fresh air.
+
+### Oviparous [U]
++ Whenever you wake up in the morning, you will lay an egg.
 
 ## Playstyle Tips
 - Activate the **Featherweight** ability for slow falling while exploring, and deactivate it to enable falling Critical Hits in combat.
