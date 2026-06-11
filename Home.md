@@ -17,5 +17,6 @@ In this wiki, you'll find:
 OriginsTweaks is available on both **[Modrinth](https://modrinth.com/mod/originstweaks)** and **[GitHub](https://github.com/ChromexUnderscore/OriginsTweaks)**. Be sure to check out these platforms for the latest updates, additional resources, and community contributions.
 
 ### Required Mods
-<a href="https://modrinth.com/mod/origins"><img src="https://img.shields.io/badge/Origins-turquoise"></a>
 <a href="https://modrinth.com/mod/fabric-api"><img src="https://img.shields.io/badge/Fabric API-peru"></a>
+<a href="https://modrinth.com/mod/origins"><img src="https://img.shields.io/badge/Origins-turquoise"></a>
+<a href="https://modrinth.com/datapack/origins-dietary-delights"><img src="https://img.shields.io/badge/Overgrown's%20Origins%3A%20Dietary%20Delight-green"></a>
