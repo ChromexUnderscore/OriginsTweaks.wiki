@@ -1,5 +1,3 @@
-# Avian
-
 The Avian origin provides players with quality of life traits such as faster movement, bonuses for farming crops and the ability to tame certain animals for free. This origin is perfect for players who enjoy taking it easy.
 
 ## Abilities
