@@ -1,4 +1,4 @@
-The Merling origin grants players aquatic abilities, making them masters of underwater exploration and combat. This origin is ideal for players who enjoy a good challenge in the ocean.
+The Merling origin grants players aquatic abilities, making them masters of underwater exploration and combat. This origin is ideal for players who enjoy a challenge or want to build underwater.
 
 ## Abilities
 
@@ -9,9 +9,9 @@ The Merling origin grants players aquatic abilities, making them masters of unde
     - Regain Moisture by:
         - Jumping in water.
         - Sitting in a water cauldron.
-        - Drinking a potion or bottle of water (**+60 Units** / * 1min per bottle).
+        - Drinking a potion or bottle of water (**+60 Units** / 1min per bottle).
     - **Conduit Power** works out of water, extends Moisture duration and delays drying out:
-        - Lasts **5 minutes** when near an activated underwater conduit.
+        - Lasts **5 minutes** after being near an activated conduit.
         - Prevents the Body Moisture Bar from expiring while active.
 
 ### Aquadynamic [OT]
@@ -36,13 +36,13 @@ The Merling origin grants players aquatic abilities, making them masters of unde
 
 ### Aquatic [C]
 - The Merling's **natural spawn point** is in ocean biomes.
-- They are part of Aquatic group, so they take more damage from the Impaling Enchantment. 
+- They are part of the Aquatic entity group, so they take more damage from the Impaling Enchantment.
 
 ## Playstyle Tips
 - Keep an eye on your **Body Moisture Bar** and plan your exploration around water sources.
-- Carry bottles of water as a backup to quickly refill your Moisture Bar when away from water sources.
+- Carry bottles of water or a water bucket as a backup to quickly refill your Moisture Bar when away from water sources.
 - Use your aquatic abilities to explore ocean monuments, shipwrecks, and other underwater structures effectively.
-- Craft a Trident for underwater combat without the need to farm Drowneds.
+- Craft a Trident for underwater combat without the need to farm Drowned.
 - Use the **Fins Ability** to quickly move through bodies of water.
-- Combine **Depth Strider** enchantments with your **Fins Ability** for unparalleled swim speeds.
+- Combine **Depth Strider** enchantments with your **Fins Ability** for higher swim speeds.
 - Use **Conduit Power** to massively extend your safe time out of water.
