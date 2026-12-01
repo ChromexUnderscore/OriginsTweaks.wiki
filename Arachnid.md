@@ -34,5 +34,5 @@ The Arachnid origin grants players spider-like abilities, allowing them to climb
 - Use the **Webshot** Ability to quickly traverse difficult terrain or cycle in and out of combat.
 - Take advantage of your size to navigate tight spaces to avoid enemies.
 - Switch between **Climbing** and **Venom** abilities depending on the situation.
-    - Toggling off **Climbing** can be helpful to not get stuck in narrow spaces such as doorways.
+    - Toggling off **Climbing** can be helpful to not get slowed down in narrow spaces such as doorways.
 - Craft cobwebs for traps, mob farms or to decorate your builds.
