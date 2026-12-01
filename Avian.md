@@ -9,12 +9,12 @@ The Avian origin provides players with quality of life traits such as faster mov
 - Activate with the **[Primary] Key** to tame certain animals.
     - **Cooldown**: 20 minutes.
     - **Tameable Animals**: Wolves, Cats, Parrots, Horses, Donkeys, Mules, Llamas.
-- Some Animals can't be tamed, but have a "trust" mechanic.
-    - Trusting animals won't run from the Avian and will aid the Avian in combat.
+- Some Animals can't be tamed, but have a "trust" mechanic in Vanilla Minecraft.
+    - Trusting animals won't run from the Avian and will sometimes aid the Avian in combat.
     - **Trusting Animals**: Axolotls, Foxes, Ocelots.
 
 ### Green Thumb [OT]
-- Harvesting crops with a hoe gives bonus item drops, which stacks with Fortune Enchantments.
+- Harvesting crops with a hoe yields bonus item drops, which stacks with Fortune Enchantments.
     - Crops also have a 50% chance to drop golden variants, including **Glistering Melons**.
 - **Glistering Melons** are edible and restore **6 Hunger Points** and **4 Saturation Points**.
 
@@ -35,7 +35,7 @@ The Avian origin provides players with quality of life traits such as faster mov
 - Whenever you wake up in the morning, you will lay an egg.
 
 ## Playstyle Tips
-- Activate the **Featherweight** ability for slow falling while exploring, and deactivate it to enable falling Critical Hits in combat or navigate tight spaces.
+- Activate the **Featherweight** ability for slow falling while exploring, and deactivate it to enable falling Critical Hits in combat or fall faster.
 - Use **Animal Friendship** to tame animals without the need of the right item.
 - Craft a hoe to increase your crop yield and gain easy access to golden variants via the **Green Thumb** Ability.
 - Use **Glistering Melons** as a reliable food option during exploration or combat.
