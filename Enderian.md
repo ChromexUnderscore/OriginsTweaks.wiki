@@ -1,4 +1,4 @@
-The Enderian origin grants players abilities inspired by the Endermen, granting teleportation, evasion , and unique physical traits. This origin is ideal for players who enjoy mobility and outmaneuvering the enemy.
+The Enderian origin grants players abilities inspired by the Endermen, granting teleportation, evasion and unique physical traits. This origin is ideal for players who enjoy high mobility and outmaneuvering the enemy.
 
 ## Abilities
 
@@ -21,7 +21,7 @@ The Enderian origin grants players abilities inspired by the Endermen, granting 
     - You cannot eat pumpkin-based foods and Players wearing a Pumpkin Helmet are invisible to you.
 
 ## Playstyle Tips
-- Use **Teleportation** to navigate challenging terrain or escape dangerous situations via free enderpearls.
+- Use **Teleportation** to navigate challenging terrain or escape dangerous situations via enderpearls.
 - Take advantage of your **increased height and reach** to interact with blocks or attack mobs that are out of reach for other origins.
-- Time the cooldown of your **Projectile Dodge** ability to avoid incoming ranged attacks. and catch your enemy off-guard.
-- Be mindful of your taller stature when navigating tight spaces or structures with low ceilings.
+- Time the cooldown of your **Projectile Dodge** ability to avoid incoming ranged attacks and catch your enemy off-guard.
+- Be mindful of your height when navigating tight spaces or structures with low ceilings.
