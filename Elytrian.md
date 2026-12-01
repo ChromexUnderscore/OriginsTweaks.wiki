@@ -3,13 +3,12 @@ The Elytrian origin grants players flight-related abilities, making them masters
 ## Abilities
 
 ### Gift of the Skies [C]
-- Press the **[Primary] Key** to ascend upwards using **25 Stamina**.
+- Press the **[Primary] Key** to ascend upwards while gliding, exhausting **25 Stamina**.
 - Max Stamina: **600**.
-    - Rest while gliding, on the ground, sleep or respawn to refill stamina.
-- Wearing **13+ Armor** weakens the ability and increases stamina costs:
-    - +50 Stamina for launching.
-    - +25 Stamina for ascending.
-    - **20+ Armor** disables launching and ascending entirely.
+    - Rest while gliding, on the ground, sleep or respawn to regenerate stamina.
+- Wearing **> 13 points of Armor** weakens the ability and doubles stamina cost of ascend
+    - **> 20 points of Armor** disables launching and ascending entirely.
+    - *Note: Each Icon on the Armor bar is worth 2 Armor Points, check your Armor Tooltips for the exact amount of Armor Points applied.*
 
 ### Companion Mounting [OT]
 - Other players can **right-click a sneaking Elytrian** to mount them.
