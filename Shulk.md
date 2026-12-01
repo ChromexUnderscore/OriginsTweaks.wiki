@@ -1,4 +1,4 @@
-The Shulk origin grants players abilities inspired by Shulkers, adding abilities related to defense and a bigger Inventory. This origin is ideal for players who enjoy tanky playstyles and want to carry more items around.
+The Shulk origin grants players abilities inspired by Shulkers, adding abilities related to defense, Gravitational Manipulation and a bigger Inventory. This origin is ideal for players who enjoy tanky playstyles and tossing their enemies around.
 
 ## Abilities
 
@@ -23,4 +23,4 @@ The Shulk origin grants players abilities inspired by Shulkers, adding abilities
 ## Playstyle Tips
 - Safeguard all your important items in your Shulker Inventory, which persists through death.
 - Build Armor via **Sturdy Skin** to absorb damage and maintain a strong defense in combat.
-- Use your quick hunger as an Advantage to heal more, but make sure to keep a stockpile of food when exploring or engaging in combat.
+- Use your quick hunger exhaustion as an Advantage to heal more, but make sure to keep a stockpile of food when exploring or engaging in combat.
