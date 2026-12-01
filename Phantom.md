@@ -5,8 +5,8 @@ The Phantom origin grants players ghostly abilities, allowing them to phase thro
 ### Soulbound [OT]
 - Introduces a **Soul Energy Bar** required for certain abilities:
     - **100 Units** of Soul Energy regenerate over **50 seconds**.
-    - Gain additional Soul Energy when near **Soulfire**.
-    - Recharge Soul Energy by killing enemies based on their max health:
+    - Gain Soul Energy when near **Soulfire** and related blocks.
+    - Gain additional Soul Energy by killing enemies based on their max health:
         - **0.5 - 5 Hearts**: +5 Soul Energy.
         - **5.5 - 10 Hearts**: +25 Soul Energy.
         - **10.5 - 50 Health**: +50 Soul Energy.
@@ -18,7 +18,7 @@ The Phantom origin grants players ghostly abilities, allowing them to phase thro
 
 ### Phase [C]
 - Smoothly phase through blocks without stopping at each layer:
-    - **Partial Phasing** restricts sprinting, swimming, and elytra flight.
+    - **Partial Phasing** restricts sprinting, swimming and elytra flight.
     - **Full Phasing** additionally prevents attacking and interacting with blocks.
 - Consumes **1.5 Soul Energy per second**.
 
@@ -29,14 +29,14 @@ The Phantom origin grants players ghostly abilities, allowing them to phase thro
     - **Cooldown**: 2 Minutes.
 
 ### Aurophobia [C]
-- Phantoms are repelled by gold:
+- Phantoms are repelled by gold.
     - Cannot eat **Golden Apples**, **Enchanted Golden Apples**, or **Golden Carrots**.
     - Cannot wear **Golden Armor**.
     - **Golden Tools** prevent mining and block interactions.
     - Cannot phase through **blocks made of pure gold**.
 
 ### Photoallergic [U]
-- You begin to burn in daylight if you are not invisible.
+- You begin to burn in daylight if you are not in phantom form.
 
 ### Translucent [U]
 - Your skin is translucent.
