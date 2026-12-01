@@ -38,10 +38,9 @@ The Feline origin grants players cat-like traits, enhanced agility and extra com
 - Activate or deactivate Night Vision using the **[Secondary] Key**.
 
 ## Playstyle Tips
-- Use **Natural Hunter** to deal damage with rapid melee strikes and keep your enemies at bay with knockback effects.
-- Resharpen your claws by sharpening them on the appropriate blocks; Wood / Wool -> Polished Stone -> Iron Block -> Diamond Block.
-- Prioritize fish-based food for a longer lasting meal.
+- Use **Natural Hunter** to deal damage with rapid melee strikes.
+- Resharpen your claws by using the following blocks in order; Logs / Wool -> Polished Stones -> Iron Block -> Diamond Block.
+- Prioritize fish-based food for a longer lasting hunger bar.
 - Take advantage of the **Acrobatic Leap** to navigate terrain, jump gaps or escape combat situations.
-- Strategically lure creepers into a group of enemies and provoke them into exploding.
 - Be mindful of your **Weak Arms** when mining and focus on gathering resources that don't require breaking tough stone blocks.
     - Use a Pickaxe enchanted with Efficiency or use Strength Potions to cancel the effects of **Weak Arms**.
